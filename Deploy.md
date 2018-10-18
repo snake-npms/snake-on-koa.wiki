@@ -6,7 +6,7 @@ $ npm install --save-dev shipit-deploy
 $ npm install --save-dev shipit-shared
 ```
 
-1. Create a `shipitfile.js` at the root of your project
+1. `Client: ` Create a `shipitfile.js` at the root of your project
 
 ```
 module.exports = shipit => {
@@ -68,7 +68,7 @@ module.exports = shipit => {
 	})
 }
 ```
-2. config nginx, eg: your app run port is `3001`
+2. `Server:` config nginx, eg: your app run port is `3001` 
 ```
 upstream my_nodejs_upstream {
     server 127.0.0.1:3001;
@@ -95,7 +95,7 @@ server {
 }
 from [here](http://pm2.keymetrics.io/docs/tutorials/pm2-nginx-production-setup)
 ```
-3. create `pm2.config.json`
+3. `Server:` create `pm2.config.json`
 ```
 {
   "name": "app-name",
