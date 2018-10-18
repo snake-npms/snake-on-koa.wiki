@@ -1,7 +1,7 @@
 
 # Use [shipit-deploy](https://github.com/shipitjs/shipit)
 ```
-$ npm install --save-dev shipit-cli
+$ npm install -g shipit-cli
 $ npm install --save-dev shipit-deploy
 $ npm install --save-dev shipit-shared
 ```
