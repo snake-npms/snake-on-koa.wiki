@@ -23,7 +23,7 @@ module.exports = shipit => {
                         ignores: ['.git', 'node_modules', 'logs', 'test', 'config/database.json', 'config/env.json'],
                         shared: {
 				overwrite: true,
-				dirs: ['logs', 'node_modules'],
+				dirs: ['logs', 'public', 'node_modules'],
 				files: [
 					'config/env.json',
 					'config/database.json',
